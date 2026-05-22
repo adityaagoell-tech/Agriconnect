@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helplines - AgriConnect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar Container -->
+    <nav class="navbar glass-effect">
+        <div class="nav-brand">
+            <span class="icon">🌱</span> <span>AgriConnect</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-btn">Dashboard</a>
+            <a href="policies.html" class="nav-btn">Policies</a>
+            <a href="helpline.html" class="nav-btn active">Helplines</a>
+            <a href="watering.html" class="nav-btn">Watering</a>
+            <a href="diagnostic.html" class="nav-btn">Diagnostic</a>
+            <a href="profit.html" class="nav-btn">Profit Ledger</a>
+            <a href="feedback.html" class="nav-btn">Feedback</a>
+        </div>
+        <button class="mobile-toggle">☰</button>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+        <section id="helplinePage" class="page-section fade-in">
+            <div class="card glass-effect full-width" style="text-align: center;">
+                <img src="helpline-icon.png" alt="Helplines" class="feature-icon-img">
+                <h2>Important Helplines</h2>
+                <div class="filter-bar mt-2" style="text-align: left;">
+                    <input type="text" id="helpSearchInput" placeholder="Search helplines by department or number...">
+                </div>
+                <ul id="helplineList" class="list-container mt-2" style="text-align: left;"></ul>
+            </div>
+        </section>
+    </main>
+
+    <div id="toast" class="toast hidden"></div>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
